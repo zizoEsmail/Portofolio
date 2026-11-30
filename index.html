@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abdelaziz Esmail — Software Engineering student &amp; Frontend Developer based in Maadi, Cairo. React.js, Next.js, ASP.NET." />
+  <title>Abdelaziz Esmail — Software Engineer</title>
+  <meta name="theme-color" content="#03050c" />
+  <meta property="og:title" content="Abdelaziz Esmail — Software Engineer" />
+  <meta property="og:description" content="Software Engineering student building web applications with React.js, Next.js and ASP.NET. Open to internships." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b8fd4'/%3E%3Ctext x='16' y='22' font-size='15' font-weight='800' text-anchor='middle' fill='white' font-family='Arial'%3EAE%3C/text%3E%3C/svg%3E" />
+  <noscript><style>#loader{display:none!important}</style></noscript>
+  <script>
+    document.documentElement.classList.add('js');
+    window.markReady=function(){var r=document.documentElement;if(r.classList.contains('ready'))return;r.classList.add('ready');window.dispatchEvent(new Event('app:ready'))};
+    setTimeout(window.markReady,5000);
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+<body>
+
+<!-- SCROLL PROGRESS BAR -->
+<div id="scroll-bar"></div>
+
+<!-- LOADER -->
+<div id="loader" role="status" aria-label="Loading">
+  <div class="ld-monogram" aria-hidden="true">
+    <span class="lc">A</span><span class="lc">E</span>
+  </div>
+  <div class="ld-track"><div class="ld-fill"></div></div>
+  <span class="ld-label">Loading portfolio</span>
+</div>
+
+<!-- CURSOR -->
+<div id="cur-dot"  aria-hidden="true"></div>
+<div id="cur-ring" aria-hidden="true"></div>
+
+<!-- BACKGROUND -->
+<canvas id="bg-canvas" aria-hidden="true"></canvas>
+<div class="orb-field" aria-hidden="true">
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+  <div class="orb orb-c"></div>
+</div>
+
+<!-- NAV -->
+<header>
+  <nav id="nav" role="navigation" aria-label="Main">
+    <a href="#hero" class="nav-logo">Abdelaziz<span class="dot">.</span>dev</a>
+    <ul class="nav-links" role="list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="https://mail.google.com/mail/?view=cm&to=abdelaziz.esmail.dev@gmail.com" target="_blank" rel="noopener noreferrer" class="nav-cta">Hire me</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ═══ HERO ═══════════════════════════════════════════════ -->
+  <section id="hero" class="sec wrap" aria-label="Introduction">
+
+    <div class="hero-left">
+      <div class="avail-tag">
+        <span class="avail-dot"></span>
+        Open to internship opportunities
+      </div>
+
+      <h1 class="hero-name" aria-label="Abdelaziz Esmail">
+        <span class="ln">Abdelaziz</span>
+        <span class="ln">Esmail</span>
+      </h1>
+
+      <p class="hero-role">Frontend Developer &amp; CS Student</p>
+
+      <p class="hero-desc">
+        Software Engineering student at Misr Higher Institute, Cairo.
+        I build scalable, accessible web applications — React&nbsp;frontends,
+        ASP.NET backends — with a sharp focus on performance
+        and clean, maintainable code.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-fill">
+          See my work
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+    </div>
+
+    <!-- 3D identity card -->
+    <div class="hero-card-col" aria-hidden="true">
+      <div class="hero-card">
+        <div class="av-wrap">
+          <div class="av-ring"></div>
+          <div class="av-ring"></div>
+          <div class="av-ring"></div>
+          <div class="av-circle">AE</div>
+        </div>
+        <div>
+          <div class="card-name">Abdelaziz Esmail</div>
+          <div class="card-role-lbl">SOFTWARE ENGINEER</div>
+        </div>
+        <div class="card-grid">
+          <div class="card-stat">
+            <div class="cs-val" data-count="3">3</div>
+            <div class="cs-lbl">PROJECTS</div>
+          </div>
+          <div class="card-stat">
+            <div class="cs-val">2027</div>
+            <div class="cs-lbl">GRAD YEAR</div>
+          </div>
+          <div class="card-stat">
+            <div class="cs-val" data-count="94.5">94.5%</div>
+            <div class="cs-lbl">NTI GRADE</div>
+          </div>
+          <div class="card-stat">
+            <div class="cs-val" data-count="23">23</div>
+            <div class="cs-lbl">TECH SKILLS</div>
+          </div>
+        </div>
+        <div class="card-chips">
+          <span class="card-chip">React.js</span>
+          <span class="card-chip">Next.js</span>
+          <span class="card-chip">ASP.NET</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+      Scroll
+    </div>
+
+  </section>
+
+  <div class="sec-divider" aria-hidden="true"></div>
+
+  <!-- ═══ MARQUEE ════════════════════════════════════════════ -->
+  <div class="marquee-belt" aria-hidden="true">
+    <div class="marquee-track" id="marquee-track"></div>
+  </div>
+
+  <div class="sec-divider" aria-hidden="true"></div>
+
+  <!-- ═══ ABOUT / EXPERIENCE ════════════════════════════════ -->
+  <section id="about" class="sec" aria-label="About and experience">
+    <div class="wrap">
+      <span class="eyebrow" data-reveal="fade-up">Background</span>
+      <h2 class="sec-title" data-reveal="fade-up" data-delay="70">
+        Training &amp;<br/>Experience
+      </h2>
+
+      <div class="inner">
+
+        <!-- Bio + stats -->
+        <div class="about-left" data-reveal="fade-left">
+          <p class="about-bio">
+            I'm a Software Engineering student based in Maadi, Cairo —
+            strong in OOP, data structures, and algorithms. My focus is
+            frontend: React and Next.js applications with clean architecture
+            and great UX. I'm expanding full-stack with ASP.NET and SQL as I
+            prepare for my first professional role.
+          </p>
+          <div class="about-stats" data-stagger data-stagger-gap="90">
+            <div class="a-stat">
+              <div class="a-stat-val" data-count="120">120</div>
+              <div class="a-stat-lbl">NTI training hours</div>
+            </div>
+            <div class="a-stat">
+              <div class="a-stat-val" data-count="94">94</div>
+              <div class="a-stat-lbl">% NTI final grade</div>
+            </div>
+            <div class="a-stat">
+              <div class="a-stat-val" data-count="3">3</div>
+              <div class="a-stat-lbl">Projects</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="exp-list" data-reveal="fade-right">
+
+          <div class="exp-entry">
+            <div class="exp-line-col">
+              <div class="exp-node"></div>
+              <div class="exp-vline"></div>
+            </div>
+            <div class="exp-body">
+              <div class="exp-period">Jun 2025 — Dec 2025</div>
+              <div class="exp-title">Full Stack .NET Web Developer</div>
+              <div class="exp-org">Digital Egypt Pioneers Initiative · DEPI</div>
+              <p class="exp-desc">
+                Built responsive web applications using HTML, CSS, JavaScript,
+                C#, ASP.NET, and SQL Server. Gained hands-on experience in
+                API integration and component-based architecture through
+                structured real-world projects.
+              </p>
+              <div class="exp-pills">
+                <span class="exp-pill">C# / ASP.NET</span>
+                <span class="exp-pill">SQL Server</span>
+                <span class="exp-pill">JavaScript</span>
+                <span class="exp-pill">REST APIs</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="exp-entry">
+            <div class="exp-line-col">
+              <div class="exp-node"></div>
+              <div class="exp-vline"></div>
+            </div>
+            <div class="exp-body">
+              <div class="exp-period">Aug 2025 — Sep 2025</div>
+              <div class="exp-title">Web Designer Training</div>
+              <div class="exp-org">National Telecommunication Institute · NTI</div>
+              <p class="exp-desc">
+                Completed a 120-hour intensive programme covering HTML, CSS,
+                and JavaScript through practical projects. Achieved a final
+                grade of <strong>94.5%</strong>.
+              </p>
+              <div class="exp-pills">
+                <span class="exp-pill">HTML5</span>
+                <span class="exp-pill">CSS3</span>
+                <span class="exp-pill">JavaScript</span>
+                <span class="exp-pill">UI Design</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="sec-divider" aria-hidden="true"></div>
+
+  <!-- ═══ SKILLS ══════════════════════════════════════════════ -->
+  <section id="skills" class="sec" aria-label="Technical skills">
+    <div class="wrap">
+      <span class="eyebrow" data-reveal="fade-up">Capabilities</span>
+      <h2 class="sec-title" data-reveal="fade-up" data-delay="70">
+        Technical<br/>Arsenal
+      </h2>
+
+      <div class="skills-cols">
+        <div class="skill-panel" data-reveal="fade-left">
+          <div class="skill-panel-title">Frontend</div>
+          <div class="skill-rows">
+            <div class="skill-row">
+              <div class="skill-row-top"><span class="skill-row-name">React.js / Next.js</span><span class="skill-row-pct">90%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-row-top"><span class="skill-row-name">TypeScript / JavaScript</span><span class="skill-row-pct">85%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-row-top"><span class="skill-row-name">Tailwind CSS / Sass</span><span class="skill-row-pct">88%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-row-top"><span class="skill-row-name">Redux / State Management</span><span class="skill-row-pct">80%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-panel" data-reveal="fade-right">
+          <div class="skill-panel-title">Backend &amp; Tools</div>
+          <div class="skill-rows">
+            <div class="skill-row">
+              <div class="skill-row-top"><span class="skill-row-name">C# / ASP.NET / .NET</span><span class="skill-row-pct">78%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-row-top"><span class="skill-row-name">SQL / Database Design</span><span class="skill-row-pct">75%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-row-top"><span class="skill-row-name">Git / GitHub</span><span class="skill-row-pct">85%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-row-top"><span class="skill-row-name">C++ / OOP / DSA</span><span class="skill-row-pct">80%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tag-panel" data-reveal="fade-up">
+        <div class="skill-panel-title" style="margin-bottom:20px;">All technologies</div>
+        <div class="tag-cloud" data-stagger data-stagger-gap="30">
+          <span class="t-tag">JavaScript</span><span class="t-tag">TypeScript</span>
+          <span class="t-tag">React.js</span><span class="t-tag">Next.js</span>
+          <span class="t-tag">Redux</span><span class="t-tag">HTML5</span>
+          <span class="t-tag">CSS3</span><span class="t-tag">Tailwind CSS</span>
+          <span class="t-tag">Sass</span><span class="t-tag">Bootstrap</span>
+          <span class="t-tag">Responsive Design</span><span class="t-tag">Performance Optimization</span>
+          <span class="t-tag">Lazy Loading</span><span class="t-tag">C#</span>
+          <span class="t-tag">ASP.NET</span><span class="t-tag">Entity Framework Core</span>
+          <span class="t-tag">SQL</span><span class="t-tag">C++</span>
+          <span class="t-tag">Git</span><span class="t-tag">GitHub</span>
+          <span class="t-tag">.NET</span><span class="t-tag">OOP</span>
+          <span class="t-tag">Data Structures &amp; Algorithms</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="sec-divider" aria-hidden="true"></div>
+
+  <!-- ═══ PROJECTS ═══ -->
+  <section id="projects" class="sec" aria-label="Projects">
+    <div class="wrap">
+      <span class="eyebrow" data-reveal="fade-up">Work</span>
+      <h2 class="sec-title" data-reveal="fade-up" data-delay="70">Featured<br/>Projects</h2>
+      <div class="proj-grid">
+
+        <article class="proj-card" data-reveal="fade-left">
+          <div class="proj-header"><div class="proj-icon" aria-hidden="true">🎬</div></div>
+          <h3 class="proj-name">FrameX</h3>
+          <p class="proj-desc">A responsive movie discovery web application to explore trending movies, TV shows, and actors using external APIs.</p>
+          <ul class="proj-bullets">
+            <li>Integrated the TMDB API for real-time data — trending, details, ratings, and release dates</li>
+            <li>Modern, responsive UI built with React.js and Tailwind CSS</li>
+            <li>Search to quickly find movies and TV shows</li>
+            <li>Dynamic movie detail pages with related recommendations</li>
+            <li>Clean UI/UX and a reusable component architecture</li>
+            <li>Application state managed with React hooks</li>
+          </ul>
+          <div class="proj-tags"><span class="proj-tag">React.js</span><span class="proj-tag">Tailwind CSS</span><span class="proj-tag">TMDB API</span><span class="proj-tag">React Hooks</span></div>
+        </article>
+
+        <article class="proj-card" data-reveal="fade-right">
+          <div class="proj-header"><div class="proj-icon" aria-hidden="true">🚌</div>
+            <a href="https://zizoesmail.github.io/Mwasalaty/" target="_blank" rel="noopener noreferrer" class="proj-ext" aria-label="Open Mowasalaty live page"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg></a></div>
+          <h3 class="proj-name">Mowasalaty</h3>
+          <p class="proj-desc">Smart Transportation Solution — a concept that helps people find convenient, affordable commuting options by connecting those travelling in the same direction.</p>
+          <ul class="proj-bullets">
+            <li>Multiple transport options: microbuses, buses, metro, and shared rides</li>
+            <li>Compare estimated travel time and transportation costs</li>
+            <li>Identifies nearby pickup points for easier daily commuting</li>
+            <li>Ride-sharing approach that connects people heading to the same destination to cut waiting time and cost</li>
+            <li>Analysed user needs, identified transport challenges, and defined project requirements</li>
+          </ul>
+          <div class="proj-tags"><span class="proj-tag">Concept</span><span class="proj-tag">Requirements Analysis</span><span class="proj-tag">Mobility</span></div>
+        </article>
+
+        <article class="proj-card" data-reveal="fade-up">
+          <div class="proj-header"><div class="proj-icon" aria-hidden="true">♻️</div></div>
+          <h3 class="proj-name">JOZOUR</h3>
+          <p class="proj-desc">Resource Matching &amp; Innovation Platform — a web platform concept connecting owners of underutilised resources with manufacturers and innovators, turning unused materials into valuable products.</p>
+          <ul class="proj-bullets">
+            <li>Connects resource owners with factories and manufacturers to explore material reuse</li>
+            <li>Innovation challenges that bring students, designers, and creative teams together around available materials</li>
+            <li>Structured sections: Materials &amp; Resources, Challenges, Teams, Projects, and User Dashboards</li>
+            <li>Designed user journeys for resource listing, team collaboration, challenge participation, and project submission</li>
+            <li>Responsive, interactive site built with HTML5, CSS3, and Vanilla JavaScript</li>
+            <li>Focus on clean UI/UX, intuitive navigation, and a scalable structure</li>
+          </ul>
+          <div class="proj-tags"><span class="proj-tag">HTML5</span><span class="proj-tag">CSS3</span><span class="proj-tag">Vanilla JavaScript</span><span class="proj-tag">UI/UX</span></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="sec-divider" aria-hidden="true"></div>
+
+  <!-- ═══ EDUCATION ════════════════════════════════════════════ -->
+  <section id="education" class="sec" aria-label="Education">
+    <div class="wrap">
+      <span class="eyebrow" data-reveal="fade-up">Studies</span>
+      <h2 class="sec-title" data-reveal="fade-up" data-delay="70">Education</h2>
+      <div class="edu-card" data-reveal="fade-up">
+        <div class="edu-icon" aria-hidden="true">🎓</div>
+        <div>
+          <div class="edu-school">Misr Higher Institute for Engineering and Technology</div>
+          <div class="edu-degree">Faculty of Computers and Informatics</div>
+          <div class="edu-meta">
+            <span class="edu-period">Sep 2023 — Present</span>
+            <span class="edu-badge">Expected graduation 2027</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="sec-divider" aria-hidden="true"></div>
+
+  <!-- ═══ CONTACT ══════════════════════════════════════════════ -->
+  <section id="contact" class="sec" aria-label="Contact">
+    <div class="wrap" style="display:flex;flex-direction:column;align-items:center;text-align:center;">
+
+      <div class="contact-orb-wrap" aria-hidden="true">
+        <div class="c-ripple"></div>
+        <div class="c-ripple"></div>
+        <div class="c-ripple"></div>
+        <div class="contact-orb-inner">✉</div>
+      </div>
+
+      <h2 class="contact-heading" data-reveal="fade-up">Let's build<br/>together</h2>
+      <p class="contact-sub" data-reveal="fade-up" data-delay="90">
+        I'm actively looking for an internship where I can contribute,
+        learn from great engineers, and ship real products.
+        If that sounds like a fit — reach out.
+      </p>
+
+      <div class="contact-links" data-stagger data-stagger-gap="80">
+
+        <a href="https://mail.google.com/mail/?view=cm&to=abdelaziz.esmail.dev@gmail.com" target="_blank" rel="noopener noreferrer" class="c-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 8l9 6 9-6M3 8v10a1 1 0 001 1h16a1 1 0 001-1V8M3 8a1 1 0 011-1h16a1 1 0 011 1"/>
+          </svg>
+          abdelaziz.esmail.dev@gmail.com
+        </a>
+
+        <!-- WhatsApp — number: 01551713557 (Egypt +20) -->
+        <a href="https://wa.me/201551713557" target="_blank" rel="noopener noreferrer" class="c-link wa">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/>
+          </svg>
+          WhatsApp: +20 155 171 3557
+        </a>
+
+        <a href="https://linkedin.com/in/abdelaziz-esmail" target="_blank" rel="noopener noreferrer" class="c-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="4"/>
+            <path d="M7 10v7M7 7v.01M11 10v7m0-5a3 3 0 016 0v5"/>
+          </svg>
+          linkedin.com/in/abdelaziz-esmail
+        </a>
+
+      </div>
+
+      <a href="https://mail.google.com/mail/?view=cm&to=abdelaziz.esmail.dev@gmail.com" target="_blank" rel="noopener noreferrer" class="btn btn-fill">
+        Send a message
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="footer-l">© 2026 Abdelaziz Esmail Abdelaziz — Maadi, Cairo, EG</div>
+  <div class="footer-r">
+    <a href="https://linkedin.com/in/abdelaziz-esmail" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://mail.google.com/mail/?view=cm&to=abdelaziz.esmail.dev@gmail.com" target="_blank" rel="noopener noreferrer">Email</a>
+    <a href="https://wa.me/201551713557" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="back-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 19V5M5 12l7-7 7 7"/>
+  </svg>
+</button>
+
+<script src="js/nav.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/marquee.js"></script>
+<script src="js/scroll.js"></script>
+
+</body>
+</html>

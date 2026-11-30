@@ -1,0 +1,54 @@
+/* ================================================================
+   tokens.css  —  Design System Foundation
+   ================================================================ */
+:root {
+  /* Palette — dark, restrained, premium */
+  --void:      #03050c;
+  --void-1:    #070a14;
+  --void-2:    #0d1220;
+
+  --ink-0:     #ffffff;
+  --ink-1:     #eef2f8;
+  --ink-2:     #8fa3b8;
+  --ink-3:     #8093a7;
+  --ink-4:     #5b6b7c;
+
+  --blue:      #3b8fd4;
+  --blue-hi:   #7ec8f5;
+  --blue-lo:   rgba(59,143,212,0.10);
+  --blue-glow: rgba(59,143,212,0.18);
+
+  --indigo:    #5b5bd6;
+  --indigo-lo: rgba(91,91,214,0.10);
+  --indigo-glow: rgba(91,91,214,0.18);
+
+  --green:     #22c55e;
+  --green-lo:  rgba(34,197,94,0.10);
+
+  --surface:   rgba(255,255,255,0.030);
+  --surface-2: rgba(255,255,255,0.055);
+  --border:    rgba(255,255,255,0.065);
+  --border-2:  rgba(255,255,255,0.12);
+
+  /* Typography */
+  --font-display: 'Syne', system-ui, sans-serif;
+  --font-sans:    'Inter', system-ui, sans-serif;
+  --font-mono:    'JetBrains Mono', 'Courier New', monospace;
+
+  /* Space */
+  --px:  clamp(20px, 5.5vw, 96px);
+  --py:  clamp(80px, 12vh, 140px);
+
+  /* Radius */
+  --r-1: 6px;
+  --r-2: 12px;
+  --r-3: 20px;
+  --r-4: 32px;
+
+  /* Easing — all named after what they feel like */
+  --spring:   cubic-bezier(0.16, 1, 0.3, 1);
+  --snap:     cubic-bezier(0.32, 0, 0.67, 0);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in:  cubic-bezier(0.64, 0, 0.78, 0);
+  --ease-io:  cubic-bezier(0.65, 0, 0.35, 1);
+}
